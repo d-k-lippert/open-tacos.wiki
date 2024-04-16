@@ -26,7 +26,13 @@ Despite the small size of OpenBeta it is still important. Even though rock climb
 
 
 ## Which technologies are involved?
+![image](https://github.com/d-k-lippert/open-tacos/assets/51745385/5a7323f7-1b3e-41c7-b863-8f0abaa43b5d)
+As shown in the image above, the frontend of the platform mainly uses Typescript (96%), JavaScript (2,1%) and some CSS (1.7%). It is a project built with React.js and using the Next.js framework on top of that. For styling the Tailwind framework is used. For the package management `yarn` is used.
 
 ## Is the project in a development phase or a maintenance/evolution phase?
+The project is already in production and most of the essential features of the platform are developed already. Even though their github page says that the project currently is in the MVP stage which is more related to the development phase. From the issue section we can tell, that the MVP stage is reached and the core features are implemented already. As the basic infrastructure is deployed and most of the functionality is there we would classify the project somewhere between the development and the maintenance phase.
 
 ## Are there many issues to fix?
+![image](https://github.com/d-k-lippert/open-tacos/assets/51745385/53ec2c7e-0c7b-46c0-af57-0ea33d3d70ff)
+
+As of now OpenBeta has 83 open issues and currently 9 open pull requests.
