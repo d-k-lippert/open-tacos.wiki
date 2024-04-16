@@ -36,4 +36,4 @@ The project is already in production and most of the essential features of the p
 ## Are there many issues to fix?
 ![image](https://github.com/d-k-lippert/open-tacos/assets/51745385/53ec2c7e-0c7b-46c0-af57-0ea33d3d70ff)
 
-As of now OpenBeta has 83 open issues and currently 9 open pull requests.
+As of now OpenBeta has 83 open issues and currently 9 open pull requests. Also they have a github project board with a backlog to pick issues from. Most of them are not assigned yet.
