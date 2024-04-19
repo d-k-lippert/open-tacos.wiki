@@ -1,0 +1,1 @@
+# Issue #1108 - Map Layer Selector
