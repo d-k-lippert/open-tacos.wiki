@@ -28,7 +28,7 @@ Currently there are 66 contributors and there is a Discord-Channel dedicated to 
 ![image](https://github.com/d-k-lippert/open-tacos/assets/51745385/fd188105-1150-40ec-9251-a90b40249c78)
 
 ## How important is openbeta.io and why do we want to contribute?
-Despite the small size of OpenBeta it is still important. Even though rock climbing is a niche sport, it is getting more and more popular. Climbing and bouldering halls are popping up everywhere and people develop more interest also in climbing out in nature. As rock climbing can be a dangerous sport that heavily depends knowledge it is important to gain knowledge about a climbing route before actually climb. This is where OpenBeta comes into the picture by proving a community based database, where we can search and find information about rock climbing. 
+Despite the small size of OpenBeta it is still important. Even though rock climbing is a niche sport, it is getting more and more popular. Climbing and bouldering halls are popping up everywhere and people develop more interest also in climbing out in nature. As rock climbing can be a dangerous sport that heavily depends knowledge it is important to gain knowledge about a climbing route before actually climb. This is where OpenBeta comes into the picture by providing a community based database, where we can search and find information about rock climbing routes. 
 
 ![image](https://github.com/d-k-lippert/open-tacos/assets/51745385/bf4a80e6-790e-4462-a4b7-870d4382c7c5)
 
