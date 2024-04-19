@@ -18,18 +18,6 @@ The prerequisites for these todos were already met, so we did not need to instal
 
 The project uses node.js version 18.20.2 which was the reason we had to downgrade our current version (20.22.0). We did that utilizing the nvm (Node Version Manager), which allowed us to install multiple node.js versions and switch them conveniently.
 
-\
-\
-\
-\
-\
-\
-\
-\
-\
-\
-
-
 The url: <http://localhost:3000/maps> looked like this before we picked up our work:
 
 ![](https://lh7-us.googleusercontent.com/SD9G-lhcpJyCTpEdHllSdJHr8zUB0wmXxBOn9Ob2ibiOHQwLvU8ALBIkDH5tS4ZQjYBLTOJ2SsxljO7f6-o8pgwXyfaCK-fdVkksXv_CAkzZWgxWxkNjstcrG3UAuEjPUeUwElZAPgaoQwii0w5kP_M)
@@ -37,15 +25,6 @@ The url: <http://localhost:3000/maps> looked like this before we picked up our w
 The task here included the changing of the static implementation of the mapstyle and passing it to the \<Map> component which is implemented as a child of the GlobalMap.tsx component. This should happen by opening an overlay menu in which 3 different map styles are available. The position for the menu should be in the bottom left above the map scale. After the implementation we figured it should look like this:
 
 ![](https://lh7-us.googleusercontent.com/MBs4hHzFFXtqQOdWGIDmi03jSPn_9HHLbiRg3KtMGhlOsND6PF9XCSq-2iDqcsT4lk_mKXHgsqWh9-tZzHFkMeLHxMp2nZzs6I4dP3FKt-aFC9Ky7Vc4xMVBIQQPDFvVNWXacj_Ji0NbNhBpmooVPto)
-
-\
-\
-\
-\
-\
-\
-
-
 
 ## Changes to the source code files:<a id="changes-to-the-source-code-files"></a>
 
@@ -59,23 +38,12 @@ Adding necessary changes to the GlobalMap.tsx 
 
 ![](https://lh7-us.googleusercontent.com/cj7ylSGFJryxC1PKFB41JWpLBGRF1v7Bgn0G8JZuwIFs_HRZrSlD7Y44j6q-6Bs1idhW3LAS74VOakPy4rZQqo_R9MsQFCT8wgSb17pR4OV3HiqNHm7mmqoNM9pHXifPLoqYf3N8VJDiHfL95dKuHsQ)
 
-\
-
 
 Most of the addition were done here MapLayersSelector.tsx: 
 
 ![](https://lh7-us.googleusercontent.com/itOxNFZiSxANPULkuLY5J71swuLKbXmLjw5JC0BAuplg9U1bxYdM3GMtHs_5glpaiLNhOX7-gFJvQSauV5HD5DmKD-Sp9C5bdoDrnqbPCRvFneu8XifwW68pv0GdQmKK6HGQJSomqA6Q0q1WthSo7RE)
 
 ![](https://lh7-us.googleusercontent.com/zxE772CKUR7yIO_3n0ohJiYmemLVTHA_stkPZ1JK3TeysHTrlpXKq7csD-C15IUQFS-pTMnF-HJ5ASxH4OUP4KSJuiJ86bqh_F4LB1VfBC93q2zrWBR9KtGdxDMzDIKJbVEhazVXcqo--zOg0duR9E4)
-
-\
-\
-\
-\
-\
-\
-\
-\
 
 
 And lastly the changes to the MapSelector.tsx:
