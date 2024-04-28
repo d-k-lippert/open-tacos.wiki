@@ -6,7 +6,7 @@ The issue #1113 was actually a feature request. It was requested to synchronise 
 
 The issue contained an example of such a behaviour on the differen website, with an example of what the url might look like and the place on the project where this functionality should be added.
 
-TODO: Picture of the issue
+<img width="855" alt="Screenshot 2024-04-28 at 18 46 01" src="https://github.com/d-k-lippert/open-tacos/assets/38503175/ffa2fa9d-b3f4-43fe-bbf5-6662f973abe2">
 
 
 ## Changes to the source code files:<a id="changes-to-the-source-code-files"></a>
@@ -15,7 +15,8 @@ It was a pretty standar task to implement. Syncing the state of the website with
 To imlpement this particular request I found the component that holds map functionality.
 
 This component was used in two different places
-TODO: picture of the Usage
+
+<img width="450" alt="Screenshot 2024-04-28 at 18 50 27" src="https://github.com/d-k-lippert/open-tacos/assets/38503175/5635112f-699f-4f4b-abce-7ae3efdaad76">
 
 Therefore, it was important to maintain backward compatibilities.
 
@@ -30,31 +31,29 @@ And a callback that will communicate current zoom and coordinated when user move
 onCameraMovement
 ```
 
-TODO: Picture of the GlobalMap.tsx changes
+<img width="1981" alt="Screenshot 2024-04-28 at 18 53 04" src="https://github.com/d-k-lippert/open-tacos/assets/38503175/93c5b86e-274e-4d8e-83e0-dfc69fc4355f">
 
 On the consumer-component I receive changes from the main component and sync them with the data in the URL 
 
-TODO: Picture of FullscreenMap.tsx
-
+<img width="1117" alt="Screenshot 2024-04-28 at 18 55 15" src="https://github.com/d-k-lippert/open-tacos/assets/38503175/d1ae3984-1b65-4f7d-b96b-fb17693eaa48">
 
 ## The Design of the task<a id="the-design-of-the-task"></a>
 
-In order to select the task, we searched through the different open issues on the github repository. When we found an interesting one yeat suitable for the first issue, we reached out to the owners, who then assigned the issue to us.
+In order to select the task, I've searched through the different open issues on the github repository. When I found an interesting one yeat suitable for the first issue, there was already created pull request. But it didn't seem to be ready and appeared to be abandoned. So I took over the task and implemented the requested changes. That was appreciated by the community.
 
-<img width="859" alt="Screenshot 2024-04-26 at 11 03 39" src="https://github.com/d-k-lippert/open-tacos/assets/67206170/22c1d3b9-96a7-4737-ae11-9a4df29210c9">
+It was very convenient to contribute to this project, since they are using the industry leading framework [Next.js](https://nextjs.org). They also set up static analysis rules which helps to follow their guidelines.
 
-It was really very convinient to contribute to this project, since they are using the industry leading framework Next.js. They also set up static analysis rule which helps to follow their guidlines.
+Once I implemented the requested changes I created [a PR](https://github.com/OpenBeta/open-tacos/pull/1125).
+The very same day I got a few comments on my changes, which were very valuable. Apart from the comments it was really nice to get a positive feedback.
 
-Once I implemented the requested changes I create [a PR](https://github.com/OpenBeta/open-tacos/pull/1125).
-The very same day I got a few comments on my changes, which were very helpful. Appart from the comments it was really nice to get a possitive feedback
-
-TODO: picture of a hear reaction
+<img width="352" alt="Screenshot 2024-04-28 at 19 02 58" src="https://github.com/d-k-lippert/open-tacos/assets/38503175/42343486-2e2f-4731-ada4-475ddc59f171">
 
 Each pull request also has a specific template which is also helpful for contributors.
 
 This is the short demostration of the changes
 
-TODO: gif
+![save-map](https://github.com/d-k-lippert/open-tacos/assets/38503175/d029b9fd-04a8-47df-8689-0035d61aa82a)
+
 
 
 
