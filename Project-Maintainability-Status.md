@@ -1,6 +1,10 @@
 ## Task:
 Provide a brief insight into your assessment of the "maintainability" status (cost/effort to add/fix features/faults) of the project based on your experience while tackling the issues. You can use a 6-scaled rating (A to F) or a Likert-scale (1 to 5) to score the quality level of knowledge artefacts (documentation, source code, community support, etc.), detailing and explain why you gave it that rating and suggesting concrete improvements on each artefact.
 
+## Insight in the Project:
+In general the team actually had a good time working on the issues. The hardest part actually was finding an issue. Even though there are currently 80 issues (11.05.2024), many of them are done, but not closed or are being reviewed. 
+The community is very active, really kind and the contributors are replying really fast. The team introduced itself on the projects discord channel and and were assigned issues by one of the main contributors in less than 1 hour. The documentation is really good in general, explaining most parts of the project, which makes it really easy to setup. There is no setup needed for the backend if the task is on the frontend, because it connects to the staging backend by default, which makes it really easy and quick to setup. In general the issues are documented very well, making it easy to pick up the work easily and effortless. In one case even a case recommendation, which components to use and files to create were provided. 
+
 ## Knowledge Artefacts:
 
 ### Source Code:
@@ -43,6 +47,9 @@ Provide a brief insight into your assessment of the "maintainability" status (co
 * (5/5) 
 * Tests are run each time someone tries to commit a change locally. A Linter is run - enforcing the right code formatting an type correctness. Also Jest test are run each time someone tries to commit.
 
+### CI/CD:
+* (5/5) 
+* Is set up and is initiated when a PR is made. The PR needs to pass several checks and be approved by one of the main contributors.
 
 ### Overall Rating:
-* (46/50) -> (4,6/5) ~ (5/5)
+* (51/55) -> (4,6/5) ~ (5/5)
