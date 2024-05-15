@@ -9,20 +9,20 @@ The team introduced itself on the projects discord channel and were assigned iss
 ## Knowledge Artefacts:
 
 ### Source Code:
-* (5/5)
-* Really high quality code, easy to dive into, loosely coupled.
+* (4/5)
+* The source code of OpenBetas frontend is of really high quality. It's easy to dive into and loosely coupled. They follow best practices for Next.js applications. For example: file based routing for the /pages folder: This is an easy to maintain routing structure because every file in the page folder gets a route that is accessible as a certain url. Another best practice is the usage of Typescript instead of solely JavaScript. The huge gain here is the autocompletion for classes and objects and methods.
+In some components we find interface definitions. These could be outsourced in different files that have the same name and are located for example in a /types or /models folder. If someone down the line needs to use a certain data type, these types could be accessed there, instead of newly created which leads to duplicate code, because the same type is defined twice in different files. So in total we would give (4/5) points.
 
 ### Documentation:
 * (4/5) 
-* really good in general, only thing missing is the documented recommendation using Daisy UI missing (was later noted in a PR-Discussion).
-
+* The documentation is really good in general. The only thing missing is a hint that the project not only uses Tailwind CSS as a styling framework but also Daisy UI, which is built on top of Tailwind. The implementation of Daisy UI of course could be found in the tailwind-config.js or the package.json, but if it is not pinpointed into this direction, one might rather use bare tailwind classes instead of Daisy UI classes to style components. This experience was made during a PR in which we used Tailwind classes to for styling. One of the main contributors then said himself that the preferred usage of Daisy UI classes should be added to the documentation. This is why we give (4/5) points.
 ### Issues and Discussions:
 * (3/5)
-* Some Issues are not closed even though they are done already, main discussions are done on Discord, but its hard sometimes to keep track of current information because it's distributed. 
+* The way Issues and Discussion are handled is okay, but has some potential to improve. Some Issues are not closed, even though they are done already. The main discussions are done on Discord, but it's hard sometimes to keep track of current information because it's distributed. They follow a certain pattern for Issues, which is good, but if a PR and it's branch is merged the corresponding branch should be deleted and the corresponding issue it tackles should be marked as "done". The (3/5) we gave is mostly based on the lack of traceability. 
 
 ### Pull Requests:
 * (5/5)
-* Very good, because they follow a specific template, making it easy to fit in.
+* The way the PRs work is actually very good. They follow a certain template, making it easy to fill in important information about the task that was worked on. The only drawback might be that branches are not deleted after the PR was accepted and the corresponding issue is marked as done, but we addressed that already in the previous knowledge artifact. This is why we give (5/5) points.
 
 ### Releases:
 * (2/5) 
@@ -34,7 +34,7 @@ The team introduced itself on the projects discord channel and were assigned iss
 
 ### Project Board:
 * (4/5) 
-* Project Management is set up and providing some sort of a roadmap on which ticket/task to pick up next. Could be tidied up a little bit better and not all of the task "In Progress" and in "To Do" are assigned to specific persons. That's why we gave 4 out of 5 points
+* Project Management is set up and providing some sort of a roadmap on which ticket/task to pick up next. Could be tidied up a little bit better and not all of the task "In Progress" and in "To Do" are assigned to specific persons. That's why we gave 4/5 points.
 
 ### Contributor Guidelines:
 * (5/5) 
