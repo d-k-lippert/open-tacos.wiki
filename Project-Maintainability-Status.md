@@ -26,35 +26,35 @@ In some components we find interface definitions. These could be outsourced in d
 
 ### Releases:
 * (2/5) 
-* No releases are set up but the releases are set up as tags. So the different versions are to be found under the tags section, which could be misleading. These tags could be moved to the releases section. That's why we gave (2/5)
+* No releases are set up but the releases are set up as tags. So the different versions are to be found under the tags section, which is misleading as we perceive it. These tags could be moved to the releases section. That's why we gave (2/5).
 
 ### Branches:
 * (4/5) 
-* Standard branching structure (main / staging / dev) but it could be tidied up a little more often, because there is a tendency for the branches to grow more and more. Currently there are 17 branches from which only 2 . 
+* OpenBeta has a standard branching structure (main / staging / dev), which is a best practice. But it could be tidied up a little more often, because there is a tendency for the branches to grow more and more. Currently there are 17 branches from which only 3 of them are active and 14 are stale. This is why we gave (4/5) points. 
 
 ### Project Board:
 * (4/5) 
-* Project Management is set up and providing some sort of a roadmap on which ticket/task to pick up next. Could be tidied up a little bit better and not all of the task "In Progress" and in "To Do" are assigned to specific persons. That's why we gave 4/5 points.
+* Project Management is set up and providing a roadmap on which ticket/task to pick up next. This could be tidied up a little bit better and not all of the task "In Progress" and in "To Do" are assigned to specific persons. That's why we gave 4/5 points.
 
 ### Contributor Guidelines:
 * (5/5) 
-* Very easy to find and to follow - impeccable.
+* Very easy to find and to follow as it links to their [contribution guide](https://docs.openbeta.io/how-to-contribute/overview) - impeccable, this is why we gave (5/5).
 
 ### Community Support
 * (5/5)
-* Even though the community is relatively small (69 contributors on github and 398 on discord) it is very active. Help is provided very fast and there are discussions everyday. 
+* Even though the community is relatively small (69 contributors on github and 398 on discord) it is very active. Help is provided very fast and there are discussions everyday. (5/5) for the OpenBeta community. 
 
 ### Licenses:
 * (4/5) 
-* It's said that the project is under AGPL License - Dedicated section about the License should also be linked to the AGPL License terms and conditions like for example it's common for the MIT license.
+* It's said that the project is under AGPL License - Dedicated section about the License should also be linked to the AGPL License terms and conditions like for example it's common for the MIT license. Because it is not linked directly in the License section in the README we only give (4/5).
 
 ### Tests:
-* (5/5) 
-* Tests are run each time someone tries to commit a change locally. A Linter is run - enforcing the right code formatting an type correctness. Also Jest test are run each time someone tries to commit.
+* (4/5) 
+* Tests are run each time someone tries to commit a change locally. A Linter is run - enforcing the right code formatting an type correctness. Also Jest test are run each time someone tries to commit, but it seems as there are not that many tests setup which is why we not give the best grade here. So only (4/5).
 
 ### CI/CD:
 * (5/5) 
-* Is set up and is initiated when a PR is made. The PR needs to pass several checks and be approved by one of the main contributors.
+* CI/CD is set up and initiated when a PR is made. The PR needs to pass several checks and be approved by one of the main contributors. This enforces quality and and combined with the previous section to a high maintainability because it prevents unwanted changes to be merged accidentally. 
 
 ### Overall Rating:
 * (51/60) -> (4,25/5) ~ (4/5)
