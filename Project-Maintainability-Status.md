@@ -56,5 +56,6 @@ In some components we find interface definitions. These could be outsourced in d
 * (5/5) 
 * CI/CD is set up and initiated when a PR is made. The PR needs to pass several checks and be approved by one of the main contributors. This enforces quality and and combined with the previous section to a high maintainability because it prevents unwanted changes to be merged accidentally. 
 
-### Overall Rating:
+### Overall Rating and Conclusion:
 * (51/60) -> (4,25/5) ~ (4/5)
+* OpenBeta is a well-structured project with an excellent community and solid development practices. The primary criticisms revolve around chore tasks such as issue closure, branch maintenance, and release management. Addressing these areas would improve the workflow and enhance the project's overall maintainability. Despite these minor issues, the project has a high quality, supportiveness, and follows best practices, making it an excellent environment for contributors to start and grow.
